@@ -1,0 +1,4 @@
+shift,total_batches,total_produced,total_scrap,scrap_rate_pct,avg_planned_cycle_sec,avg_actual_cycle_sec,avg_cycle_variance_sec,scrap_cost
+Afternoon,5,2310,72,3.12,50.0,53.7,3.7,1342.0
+Night,4,1750,41,2.34,48.75,51.13,2.38,656.6
+Morning,7,3600,63,1.75,45.0,45.79,0.79,1138.7

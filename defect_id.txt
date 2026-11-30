@@ -1,0 +1,5 @@
+defect_code,category,severity,occurrences,total_scrap_qty,defect_cost,share_of_total_scrap_cost_pct
+DEF-01,Dimensional,High,4,67,1376.0,47.93
+DEF-02,Surface Finish,Medium,4,42,850.5,29.62
+DEF-03,Assembly,High,2,34,421.6,14.68
+DEF-04,Minor Cosmetic,Low,2,13,223.0,7.77

@@ -1,0 +1,16 @@
+machine_code,machine_name,department,total_produced,total_scrap,scrap_rate_pct,target_scrap_pct,variance_vs_target_pct,scrap_cost
+MCH-02,Centro Lavoro B2,Machining,1625,66,4.06,2.5,1.56,1452.0
+MCH-01,Tornio CNC A1,Machining,2040,45,2.21,2.0,0.21,832.5
+MCH-04,Linea Montaggio D1,Assembly,2410,47,1.95,1.8,0.15,582.8
+MCH-03,Rettifica C1,Finishing,1585,18,1.14,1.5,-0.36,270.0
+
+defect_code,category,severity,occurrences,total_scrap_qty,defect_cost,share_of_total_scrap_cost_pct
+DEF-01,Dimensional,High,4,67,1376.0,47.93
+DEF-02,Surface Finish,Medium,4,42,850.5,29.62
+DEF-03,Assembly,High,2,34,421.6,14.68
+DEF-04,Minor Cosmetic,Low,2,13,223.0,7.77
+
+shift,total_batches,total_produced,total_scrap,scrap_rate_pct,avg_planned_cycle_sec,avg_actual_cycle_sec,avg_cycle_variance_sec,scrap_cost
+Afternoon,5,2310,72,3.12,50.0,53.7,3.7,1342.0
+Night,4,1750,41,2.34,48.75,51.13,2.38,656.6
+Morning,7,3600,63,1.75,45.0,45.79,0.79,1138.7
